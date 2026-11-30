@@ -1,0 +1,12 @@
+Vendor: Northwind Supplies
+Invoice Number: NW-104
+Invoice Date: January 5, 2025
+Currency: USD
+
+Description       Qty   Unit Price   Amount
+Paper              2       10.00      20.00
+Toner               1       80.00      80.00
+
+Subtotal: $100.00
+Tax: $8.25
+Total Due: $108.25

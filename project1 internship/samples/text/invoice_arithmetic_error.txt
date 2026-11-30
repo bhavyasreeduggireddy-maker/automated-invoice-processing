@@ -1,0 +1,7 @@
+Vendor: Acme Office Co
+Invoice #: AC-992
+Invoice Date: 2025-01-20
+Currency: USD
+Subtotal: 450.00
+Tax: 36.00
+Total: 599.00

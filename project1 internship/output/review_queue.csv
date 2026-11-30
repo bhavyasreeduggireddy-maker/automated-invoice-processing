@@ -1,0 +1,19 @@
+source_file,flagged_fields,anomaly_flags,reasons
+history_100.pdf,invoice_number,duplicate,Duplicate invoice: vendor and invoice number also appear in history_100.txt.
+history_110.pdf,invoice_number,duplicate,Duplicate invoice: vendor and invoice number also appear in history_110.txt.
+history_90.pdf,invoice_number,duplicate,Duplicate invoice: vendor and invoice number also appear in history_90.txt.
+history_outlier.pdf,invoice_number; total,duplicate; unusually_high,Duplicate invoice: vendor and invoice number also appear in history_outlier.txt. Total 500.00 USD is over 3x the comparable vendor median of 100.00 USD.
+invoice_arithmetic_error.pdf,total; invoice_number,arithmetic_mismatch; duplicate,"Subtotal + tax - discount + fees is 486.00, but total is 599.00. Duplicate invoice: vendor and invoice number also appear in invoice_arithmetic_error.txt."
+invoice_clean.pdf,invoice_number,duplicate,Duplicate invoice: vendor and invoice number also appear in invoice_duplicate.pdf. Duplicate invoice: vendor and invoice number also appear in invoice_clean.txt. Duplicate invoice: vendor and invoice number also appear in invoice_duplicate.txt.
+invoice_clean_scan.pdf,vendor_name; invoice_number; invoice_date; currency; subtotal; tax; total,read_error,Could not read document: Tesseract OCR executable was not found; install Tesseract and ensure it is on PATH
+invoice_clean_scan.png,vendor_name; invoice_number; invoice_date; currency; subtotal; tax; total,read_error,Could not read document: Tesseract OCR executable was not found; install Tesseract and ensure it is on PATH
+invoice_duplicate.pdf,invoice_number,duplicate,Duplicate invoice: vendor and invoice number match invoice_clean.pdf.
+invoice_missing_fields.pdf,invoice_number; tax; total,missing_fields,Invoice number is missing or unreadable. Tax is missing or unreadable. Total is missing or unreadable.
+history_100.txt,invoice_number,duplicate,Duplicate invoice: vendor and invoice number match history_100.pdf.
+history_110.txt,invoice_number,duplicate,Duplicate invoice: vendor and invoice number match history_110.pdf.
+history_90.txt,invoice_number,duplicate,Duplicate invoice: vendor and invoice number match history_90.pdf.
+history_outlier.txt,invoice_number; total,duplicate; unusually_high,Duplicate invoice: vendor and invoice number match history_outlier.pdf. Total 500.00 USD is over 3x the comparable vendor median of 100.00 USD.
+invoice_arithmetic_error.txt,invoice_number; total,duplicate; arithmetic_mismatch,"Duplicate invoice: vendor and invoice number match invoice_arithmetic_error.pdf. Subtotal + tax - discount + fees is 486.00, but total is 599.00."
+invoice_clean.txt,invoice_number,duplicate,Duplicate invoice: vendor and invoice number match invoice_clean.pdf.
+invoice_duplicate.txt,invoice_number,duplicate,Duplicate invoice: vendor and invoice number match invoice_clean.pdf.
+invoice_missing_fields.txt,invoice_number; tax; total,missing_fields,Invoice number is missing or unreadable. Tax is missing or unreadable. Total is missing or unreadable.

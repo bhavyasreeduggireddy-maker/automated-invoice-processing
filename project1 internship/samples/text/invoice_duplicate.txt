@@ -1,0 +1,7 @@
+Supplier: Northwind Supplies
+Invoice No: NW-104
+Date: 01/05/2025
+Currency: USD
+Subtotal: $100.00
+Tax: $8.25
+Grand Total: $108.25

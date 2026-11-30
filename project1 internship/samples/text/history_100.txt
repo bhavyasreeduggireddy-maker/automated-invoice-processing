@@ -1,0 +1,7 @@
+Vendor: Metro Print
+Invoice Number: MP-100
+Invoice Date: 2025-01-03
+Currency: USD
+Subtotal: 100.00
+Tax: 0.00
+Total: 100.00
